@@ -1,1 +1,4 @@
 # Jelajahi-IPA-Temukan-Keajaiban-
+NAMA : DEWI 
+NIM : 24690101010
+TEKPEN A (SEMESTER 5)
